@@ -1,18 +1,6 @@
 # Autotune using Python
 
-Using the GUI, you can easily load or record audio samples and modify the pitch.
-If you'd like to know how the calculations behind this program work, you can watch this video: [https://youtu.be/HvKpBbHj5cY](https://youtu.be/HvKpBbHj5cY). <br>
-The most important information given in the video will be listed below.
-If you have questions, suggestions or if you encounter a bug, be sure to let me know 
-(eg. by creating an 'issue' on GitHub).
-
-## Table of Contents
-1. [Required modules](#Required_modules)
-2. [GUI Explanation](#GUI_Explanation)
-    1. [Buttons](#Buttons)
-    2. [Selecting a scale](#Selecting_a_scale)
-    3. [Modifying frequency lines](#Modifying_frequency_lines)
-3. [Moving around and zooming in](#Navigate_spectrogram)
+A while back, I challenged myself to make autotune using Python. It turned out to be a lot more complex than I imagined, but I did succeed in making an application to pitch correct audio samples using just Python.
 
 ## Required modules <a name="Required_modules"></a>
 - matplotlib
@@ -80,23 +68,8 @@ Eg. an audio sample of a piano note could have a dominant frequency of 440 Hz th
 we want it to be 880 Hz (i.e. one octave higher), so you would set the target frequency graph to 880 Hz.
 
 With the right frequency line selected, you can modify the graph as described below:
-- **Add point:** double click where you want to insert the point
-- **Delete point:** right click the point you want to delete
-- **Move point:** drag around a point using LMB
-- **Change height of line segment:** drag a line segment up or down using LMB
-- **Snap point or line segment to closest note:** hold CTRL while dragging around the point or line segment
-                                                  (only notes of the selected scale will be considered,
-                                                  see [Selecting a scale](#Selecting_a_scale);
-                                                  in the case of a line segment, only the endpoints will get
-                                                  snapped to the closest note)
-
-### Moving around and zooming in <a name="Navigate_spectrogram"></a>
-One question you might still have is: how can I zoom in and/or move around?
-
-This can be done using the default Matplotlib buttons, which are located in the bottom left corner of the window.
-Most probably, you're going to want to use the button with the move icon (panning around with LMB and zooming in
-by dragging with RMB pressed).
-
-
-_If there are any other topics I should cover in the documentation or if you have any unanswered question,
-don't hesitate to let me know._ 
+- **Add point:** 
+- **Delete point:** 
+- **Move point:** 
+- **Change height of line segment:** 
+- **Snap point or line segment to closest note:**
